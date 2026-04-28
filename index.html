@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Feliz Aniversário Amor Da Minha Vida ❤️</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+html, body {
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+  .page {
+  width: 100%;
+  height: 100dvh;
+  overflow-y: auto;
+}
+}
+* { box-sizing: border-box; }
+
+:root {
+  --bg: #0a0a0a;
+  --gold: #c9a84c;
+  --bordeaux: #6b1d2a;
+  --text: #e8e0d0;
+  --accent: #d4a843;
+}
+
+body { font-family: 'Cormorant Garamond', serif; background: var(--bg); color: var(--text); }
+
+.page { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.8s ease, transform 0.8s ease; transform: translateY(30px); padding: 20px; overflow-y: auto; }
+.page.active { opacity: 1; pointer-events: all; transform: translateY(0); }
+
+.gold-text { color: var(--gold); }
+.glow { text-shadow: 0 0 20px rgba(201,168,76,0.3), 0 0 40px rgba(201,168,76,0.1); }
+
+.nav-btn {
+  font-family: 'Cormorant Garamond', serif;
+  background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+  border: 1px solid rgba(201,168,76,0.3);
+  color: var(--gold);
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  letter-spacing: 1px;
+}
+.nav-btn:hover { background: linear-gradient(135deg, rgba(201,168,76,0.3), rgba(201,168,76,0.1)); box-shadow: 0 0 25px rgba(201,168,76,0.2); transform: scale(1.05); }
+
+.primary-btn {
+  font-family: 'Cormorant Garamond', serif;
+  background: linear-gradient(135deg, var(--gold), #a8872e);
+  color: #0a0a0a;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  letter-spacing: 2px;
+}
+.primary-btn:hover { box-shadow: 0 0 35px rgba(201,168,76,0.4); transform: scale(1.08); }
+
+.music-btn {
+  position: fixed; top: 16px; right: 16px; z-index: 100;
+  background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.3);
+  color: var(--gold); width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  transition: all 0.3s;
+}
+.music-btn:hover { background: rgba(201,168,76,0.3); }
+
+canvas#particles { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+
+.polaroid {
+  background: #1a1a1a; padding: 12px 12px 36px; border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5); transition: transform 0.4s;
+}
+.polaroid:hover { transform: scale(1.05) rotate(-1deg); }
+
+.counter-box {
+  background: linear-gradient(135deg, rgba(201,168,76,0.1), rgba(107,29,42,0.1));
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 16px; padding: 16px 20px; min-width: 80px; text-align: center;
+}
+
+.heart-fall {
+  position: fixed; z-index: 90; pointer-events: none; animation: heartDrop linear forwards;
+  font-size: 20px;
+}
+@keyframes heartDrop {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(800px) rotate(360deg); opacity: 0; }
+}
+
+.letter-line { opacity: 0; transform: translateY(10px); transition: all 0.6s ease; }
+.letter-line.visible { opacity: 1; transform: translateY(0); }
+
+.divider {
+  width: 80px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 16px auto;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(201,168,76,0.2); }
+  50% { box-shadow: 0 0 30px rgba(201,168,76,0.4); }
+}
+</style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <canvas id="particles"></canvas><button class="music-btn" id="musicBtn" aria-label="Ativar/Desativar música"> <i data-lucide="volume-x" id="musicIcon" style="width:20px;height:20px;"></i> </button> <!-- Page 0: Hero -->
+  <div class="page active" id="page0">
+   <div class="text-center" style="z-index:1;">
+    <p class="gold-text text-sm tracking-[6px] uppercase mb-4" style="font-family:'Cormorant Garamond',serif;">✦ Você merece meu amor ✦</p>
+    <h1 id="heroTitle" class="glow" style="font-family:'Playfair Display',serif; font-size:clamp(2.5rem,8vw,5rem); font-weight:700; line-height:1.1; margin-bottom:16px;">Feliz Aniversário Amor Da Minha Vida ❤️</h1>
+    <div class="divider"></div>
+    <p id="heroSubtitle" class="text-lg mt-4 mb-10" style="color:rgba(232,224,208,0.7); max-width:400px; margin-left:auto; margin-right:auto;">Para a pessoa mais especial da minha vida</p><button class="primary-btn" onclick="goTo(1)">Abra Sua Carta 💌</button>
+   </div>
+  </div><!-- Page 1: Nossa História -->
+  <div class="page" id="page1">
+   <div style="z-index:1; max-width:600px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Capítulo I ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">Como tudo começou…</h2>
+    <div class="divider"></div>
+    <div style="background:rgba(201,168,76,0.05); border:1px solid rgba(201,168,76,0.15); border-radius:16px; padding:24px; margin:20px 0;">
+     <div style="display:flex; gap:16px; align-items:center; flex-wrap:wrap; justify-content:center;">
+<img src="ab2c6b59db6aed8e7af7ac8553e014f4_0.jpeg" style="width:120px;height:120px;border-radius:12px;object-fit:cover;">
+      <p id="historyText" style="text-align:left; flex:1; min-width:200px; font-size:1.05rem; line-height:1.8; color:rgba(232,224,208,0.8);">Eu já imaginava nossa história antes mesmo dela se iniciar.
+      Sabia que muita coisa ao seu lado iria acontecer. Até então, eu achava que sabia oque era o amor... aí você me apareceu e mostrou oque é o amor de verdade!
+      Não vivi uma vida boa até te conhecer. Era mais um largado pelo mundo a procura do amor ou da falta dele. Mas eu mal imaginava que o amor estava ao meu lado esse tempo todo...
+     Nossas conversas indiretas, olhares marcantes que me deixava noite sem dormir, perfume que ficava impregnado ao meu corpo querendo te sentir me fez cada vez mais criar coragem de dizer um simples "eu te amo" tímido mas cheio de verdades...
+     Então, cá estamos escrevendo nossa história!</p>
+     </div>
+    </div>
+    <div style="display:flex; gap:12px; justify-content:center; margin-top:20px;"><button class="nav-btn" onclick="goTo(0)">← Início</button> <button class="nav-btn" onclick="goTo(2)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 2: Sentimentos -->
+  <div class="page" id="page2">
+   <div style="z-index:1; max-width:550px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Capítulo II ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">O que eu sinto por você</h2>
+    <div class="divider"></div>
+    <div style="margin:24px 0; position:relative;">
+<div style="display:flex; gap:10px; justify-content:center; margin-bottom:16px;">
+
+  <img src="IMG_20260222_201029_739(1).jpg" style="width:110px;height:110px;border-radius:12px;object-fit:cover;">
+
+  <img src="file_00000000dad071f5bbfd21219b74cf10(1).png" style="width:110px;height:110px;border-radius:12px;object-fit:cover;">
+
+  <img src="20260228_205735(1).jpg" style="width:110px;height:110px;border-radius:12px;object-fit:cover;">
+
+</div>
+     <p id="feelingsText" style="font-size:1.2rem; line-height:2; color:rgba(232,224,208,0.85); font-style:italic;">Amor seria a palavra certa do meu sentimento...
+     Amor não é algo que conseguimos explicar, mas sim, sentir.
+     Passei rapidamente de um garoto era apaixonado por um homem que te Ama Intensamente. 
+     Se sentir amado por você é ser diferente, é sentir um lugar especial no mundo, é saber que a vida tem sentido, há planos e motivos para viver. 
+                  E se tem um motivo especial, o motivo é você...
+     </p>
+     <div style="margin-top:20px; display:flex; gap:20px; justify-content:center; flex-wrap:wrap;"><span style="background:rgba(107,29,42,0.3); border:1px solid rgba(107,29,42,0.5); padding:8px 20px; border-radius:50px; font-size:0.9rem;">Minha Pretinha 🦋</span> <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); padding:8px 20px; border-radius:50px; font-size:0.9rem;">Eu Amo Você Intensamente💫</span>
+     </div>
+    </div>
+    <div style="display:flex; gap:12px; justify-content:center; margin-top:20px;"><button class="nav-btn" onclick="goTo(1)">← Voltar</button> <button class="nav-btn" onclick="goTo(3)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 3: Galeria -->
+  <div class="page" id="page3">
+   <div style="z-index:1; max-width:600px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Memórias ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">Nossos momentos 📸</h2>
+    <div class="divider"></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:16px; margin:24px 0;">
+     <div class="polaroid">
+<div style="width:100%;height:120px;border-radius:2px;overflow:hidden;">
+  <img src="IMG-20260310-WA0182(1).jpg" style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <p style="font-size:0.75rem;margin-top:8px;color:rgba(232,224,208,0.5);">🌻</p>
+     </div>
+     <div class="polaroid">
+<div style="width:100%;height:120px;border-radius:2px;overflow:hidden;">
+  <img src="20260216_142316(1).jpg" style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <p style="font-size:0.75rem;margin-top:8px;color:rgba(232,224,208,0.5);">😎</p>
+     </div>
+     <div class="polaroid">
+<div style="width:100%;height:120px;border-radius:2px;overflow:hidden;">
+  <img src="20260306_183541(1).jpg" style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <p style="font-size:0.75rem;margin-top:8px;color:rgba(232,224,208,0.5);">😝</p>
+     </div>
+     <div class="polaroid">
+<div style="width:100%;height:120px;border-radius:2px;overflow:hidden;">
+  <img src="20260216_145300(2).jpg" style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <p style="font-size:0.75rem;margin-top:8px;color:rgba(232,224,208,0.5);">💋</p>
+     </div>
+    </div>
+    <div style="display:flex; gap:12px; justify-content:center;"><button class="nav-btn" onclick="goTo(2)">← Voltar</button> <button class="nav-btn" onclick="goTo(4)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 4: Vídeo -->
+  <div class="page" id="page4">
+   <div style="z-index:1; max-width:500px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Especial ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">Um videozinho para descontrair ❤️</h2>
+    <div class="divider"></div>
+    <div style="margin:24px auto; border:2px solid rgba(201,168,76,0.3); border-radius:16px; padding:4px; animation:pulse-glow 3s infinite; max-width:400px;">
+     <div style="background:#111; border-radius:12px; aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;">
+<div style="display:flex; justify-content:center; margin:20px 0;">
+  <video controls style="max-width:90%; border-radius:12px;">
+    <source src="lv_7592646147357854977_20260427205018.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+  </video>
+</div>
+     </div>
+    </div>
+    <div style="display:flex; gap:12px; justify-content:center;"><button class="nav-btn" onclick="goTo(3)">← Voltar</button> <button class="nav-btn" onclick="goTo(5)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 5: Carta -->
+  <div class="page" id="page5">
+   <div style="z-index:1; max-width:550px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Do coração ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">Carta pra você 💌</h2>
+    <div class="divider"></div>
+    <div style="background:linear-gradient(135deg,rgba(201,168,76,0.05),rgba(107,29,42,0.05)); border:1px solid rgba(201,168,76,0.15); border-radius:16px; padding:28px; margin:20px 0; text-align:left;">
+     <p id="letterText" class="letter-line" style="font-size:1.1rem; line-height:2; color:rgba(232,224,208,0.85); font-style:italic;">Minha pretinha… desde o nosso primeiro beijo na casa da Ingrid, eu já devia ter entendido o quanto você ia marcar minha vida.
+
+A gente viveu tanta coisa simples, mas que pra mim são gigantes: shopping, playcenter tentando pegar urso, risadas do nada, cosquinhas e momentos bobos que só fazem sentido com você.
+
+Você me acalma, me cuida e me ama de um jeito que eu nunca tinha sentido. Quando você me abraça e diz que vai ficar tudo bem, o mundo simplesmente para.
+
+Você esteve comigo nos meus momentos mais difíceis, quando eu mais precisei, e me fez sentir acolhido de verdade. Você cuidou de mim e da minha criança interior.
+
+Eu admiro quem você é. Seu jeito de olhar o mundo, de se importar, de querer ajudar até quem te machuca. 
+Eu quero tudo com você: nosso futuro, nossa casa, nossa família. Uma vida tranquila, do nosso jeito.
+
+E mesmo com tudo, a maior certeza que eu tenho é simples: nós dois conseguimos.
+
+Eu Amo Você Intensamente. Feliz aniversário, amor 🤍</p>
+     <p style="text-align:right; margin-top:16px; color:var(--gold); font-family:'Playfair Display',serif; font-style:italic;">Com todo meu amor, Delazzari ✦</p>
+    </div>
+    <div style="display:flex; gap:12px; justify-content:center;"><button class="nav-btn" onclick="goTo(4)">← Voltar</button> <button class="nav-btn" onclick="goTo(6)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 6: Contador -->
+  <div class="page" id="page6">
+   <div style="z-index:1; max-width:500px; width:100%; text-align:center;">
+    <p class="gold-text text-sm tracking-[4px] uppercase mb-2">✦ Tempo ✦</p>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700;" class="glow mb-2">Nosso tempo juntos ⏳</h2>
+    <div class="divider"></div>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:28px 0;">
+     <div class="counter-box">
+      <span id="cDays" style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);">0</span>
+      <p style="font-size:0.75rem;margin-top:4px;color:rgba(232,224,208,0.5);text-transform:uppercase;letter-spacing:2px;">Dias</p>
+     </div>
+     <div class="counter-box">
+      <span id="cHours" style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);">0</span>
+      <p style="font-size:0.75rem;margin-top:4px;color:rgba(232,224,208,0.5);text-transform:uppercase;letter-spacing:2px;">Horas</p>
+     </div>
+     <div class="counter-box">
+      <span id="cMins" style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);">0</span>
+      <p style="font-size:0.75rem;margin-top:4px;color:rgba(232,224,208,0.5);text-transform:uppercase;letter-spacing:2px;">Minutos</p>
+     </div>
+     <div class="counter-box">
+      <span id="cSecs" style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);">0</span>
+      <p style="font-size:0.75rem;margin-top:4px;color:rgba(232,224,208,0.5);text-transform:uppercase;letter-spacing:2px;">Segundos</p>
+     </div>
+    </div>
+    <p style="color:rgba(232,224,208,0.4);font-size:0.85rem;">E cada segundo valeu a pena ✦</p>
+    <div style="display:flex; gap:12px; justify-content:center; margin-top:20px;"><button class="nav-btn" onclick="goTo(5)">← Voltar</button> <button class="nav-btn" onclick="goTo(7)">Próximo →</button>
+    </div>
+   </div>
+  </div><!-- Page 7: Final -->
+  <div class="page" id="page7">
+   <div style="z-index:1; max-width:500px; width:100%; text-align:center;">
+    <div style="font-size:4rem; margin-bottom:16px;">
+     💝
+    </div>
+    <h2 style="font-family:'Playfair Display',serif; font-size:clamp(2.2rem,7vw,4rem); font-weight:700;" class="glow">Eu Amo Você Intensamente ❤️</h2>
+    <div class="divider"></div>
+    <p id="finalMessage" style="font-size:1.15rem; line-height:1.9; color:rgba(232,224,208,0.8); margin:20px 0; font-style:italic;">Você é tudo pra mim. Obrigado por existir e por fazer parte da minha vida e história. Eu amo você hoje e sempre minha pretinha...</p>
+    <div style="display:flex; gap:12px; justify-content:center; margin-top:24px;"><button class="nav-btn" onclick="goTo(6)">← Voltar</button> <button class="nav-btn" onclick="goTo(0)">Início 🏠</button>
+    </div>
+   </div>
+  </div>
+  <script>
+// Particles
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+for (let i = 0; i < 40; i++) {
+  particles.push({
+    x: Math.random() * window.innerWidth,
+    y: Math.random() * window.innerHeight,
+    size: Math.random() * 2 + 0.5,
+    speedY: -Math.random() * 0.3 - 0.1,
+    speedX: (Math.random() - 0.5) * 0.2,
+    opacity: Math.random() * 0.5 + 0.1
+  });
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    p.y += p.speedY;
+    p.x += p.speedX;
+    if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(201,168,76,${p.opacity})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// Navigation
+let currentPage = 0;
+function goTo(n) {
+  document.getElementById('page' + currentPage).classList.remove('active');
+  currentPage = n;
+  document.getElementById('page' + n).classList.add('active');
+  // Letter animation
+  if (n === 5) {
+    setTimeout(() => {
+      const ll = document.querySelector('#page5 .letter-line');
+      if (ll) ll.classList.add('visible');
+    }, 400);
+  }
+  // Hearts on final page
+  if (n === 7) spawnHearts();
+}
+
+// Falling hearts
+function spawnHearts() {
+  const hearts = ['❤️','💕','💖','💗','💝'];
+  for (let i = 0; i < 20; i++) {
+    setTimeout(() => {
+      const h = document.createElement('div');
+      h.className = 'heart-fall';
+      h.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+      h.style.left = Math.random() * 100 + '%';
+      h.style.animationDuration = (3 + Math.random() * 3) + 's';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 6000);
+    }, i * 200);
+  }
+}
+
+// Counter
+let counterDate = '2025-11-29T00:00:00';
+function updateCounter() {
+  const start = new Date(counterDate);
+  const now = new Date();
+  const diff = now - start;
+  if (diff < 0) return;
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  const secs = Math.floor((diff % 60000) / 1000);
+  document.getElementById('cDays').textContent = days;
+  document.getElementById('cHours').textContent = hours;
+  document.getElementById('cMins').textContent = mins;
+  document.getElementById('cSecs').textContent = secs;
+}
+updateCounter();
+setInterval(updateCounter, 1000);
+
+// MUSIC MP3 CONTROLADA PELO BOTÃO
+let musicPlaying = false;
+const audio = new Audio('musica.mp3');
+audio.loop = true;
+audio.volume = 0.5;
+
+function toggleMusic() {
+  if (!musicPlaying) {
+    audio.play();
+    musicPlaying = true;
+    document.getElementById('musicIcon').setAttribute('data-lucide', 'volume-2');
+  } else {
+    audio.pause();
+    musicPlaying = false;
+    document.getElementById('musicIcon').setAttribute('data-lucide', 'volume-x');
+  }
+  lucide.createIcons();
+}
+
+document.getElementById('musicBtn').addEventListener('click', toggleMusic);
+
+// Element SDK
+const defaultConfig = {
+  hero_title: 'Feliz Aniversário ❤️',
+  hero_subtitle: 'Para a pessoa mais especial da minha vida',
+  history_text: 'Cada momento ao seu lado é um presente. Desde o primeiro olhar, soube que você era especial. Nossa história é a mais bonita que eu poderia viver.',
+  feelings_text: 'Você é a razão do meu sorriso, a paz do meu coração e a alegria dos meus dias. Cada segundo ao seu lado vale mais que uma eternidade sem você.',
+  letter_text: 'Meu amor, hoje é o seu dia e eu quero que saiba o quanto você é importante pra mim. Cada dia ao seu lado é uma nova razão pra sorrir. Você transformou minha vida de um jeito que eu nunca imaginei ser possível. Te amo mais do que as palavras conseguem dizer. Feliz aniversário, meu bem. Que esse seja só mais um de muitos anos juntos. ❤️',
+  counter_date: '2025-11-29T00:00:00',
+  final_message: 'Você é tudo pra mim. Obrigado por existir e por fazer parte da minha vida. Hoje e sempre, meu coração é seu.',
+  background_color: '#0a0a0a',
+  gold_color: '#c9a84c',
+  text_color: '#e8e0d0',
+  accent_color: '#6b1d2a',
+  secondary_color: '#1a1a1a',
+  font_family: 'Playfair Display',
+  font_size: 16
+};
+
+function applyConfig(config) {
+  const c = { ...defaultConfig, ...config };
+  document.getElementById('heroTitle').textContent = c.hero_title;
+  document.getElementById('heroSubtitle').textContent = c.hero_subtitle;
+  document.getElementById('historyText').textContent = c.history_text;
+  document.getElementById('feelingsText').textContent = c.feelings_text;
+  document.getElementById('letterText').textContent = c.letter_text;
+  document.getElementById('finalMessage').textContent = c.final_message;
+
+  if (c.counter_date !== counterDate) {
+    counterDate = c.counter_date;
+    updateCounter();
+  }
+
+  // Colors
+  document.documentElement.style.setProperty('--bg', c.background_color);
+  document.documentElement.style.setProperty('--gold', c.gold_color);
+  document.documentElement.style.setProperty('--text', c.text_color);
+  document.documentElement.style.setProperty('--bordeaux', c.accent_color);
+  document.body.style.background = c.background_color;
+  document.body.style.color = c.text_color;
+
+  // Font
+  const font = c.font_family || defaultConfig.font_family;
+  const baseStack = "'Cormorant Garamond', serif";
+  document.querySelectorAll('h1,h2').forEach(el => el.style.fontFamily = `'${font}', ${baseStack}`);
+  document.querySelectorAll('.counter-box span:first-child').forEach(el => el.style.fontFamily = `'${font}', ${baseStack}`);
+
+  // Font size
+  const sz = c.font_size || defaultConfig.font_size;
+  document.body.style.fontSize = sz + 'px';
+}
+
+window.elementSdk.init({
+  defaultConfig,
+  onConfigChange: async (config) => applyConfig(config),
+  mapToCapabilities: (config) => ({
+    recolorables: [
+      { get: () => config.background_color || defaultConfig.background_color, set: v => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+      { get: () => config.secondary_color || defaultConfig.secondary_color, set: v => { config.secondary_color = v; window.elementSdk.setConfig({ secondary_color: v }); } },
+      { get: () => config.text_color || defaultConfig.text_color, set: v => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+      { get: () => config.gold_color || defaultConfig.gold_color, set: v => { config.gold_color = v; window.elementSdk.setConfig({ gold_color: v }); } },
+      { get: () => config.accent_color || defaultConfig.accent_color, set: v => { config.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); } }
+    ],
+    borderables: [],
+    fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: v => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+    fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: v => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+  }),
+  mapToEditPanelValues: (config) => new Map([
+    ['hero_title', config.hero_title || defaultConfig.hero_title],
+    ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+    ['history_text', config.history_text || defaultConfig.history_text],
+    ['feelings_text', config.feelings_text || defaultConfig.feelings_text],
+    ['letter_text', config.letter_text || defaultConfig.letter_text],
+    ['counter_date', config.counter_date || defaultConfig.counter_date],
+    ['final_message', config.final_message || defaultConfig.final_message]
+  ])
+});
+
+lucide.createIcons();
+</script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f30c6dce00eaa89',t:'MTc3NzMyMzgzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
